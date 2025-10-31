@@ -1,0 +1,25 @@
+cat > .gitignore <<'EOF'
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+.env.*
+# database credentials
+database/db_config.env
+
+# VSCode
+.vscode/
+
+# ambiente virtual
+.venv/
+venv/
+
+# arquivos de configuração sensíveis
+database/db_config.env
+
+# caches, pyc
+__pycache__/
+*.pyc
